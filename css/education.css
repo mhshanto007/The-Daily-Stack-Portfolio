@@ -1,0 +1,124 @@
+/* EDUCATION */
+.second-title{ 
+    font-family:'Alegreya SC',serif;
+    font-size:60px;
+  letter-spacing:2px;
+  text-align:center;
+  margin-top:15px;
+  margin-bottom:15px;
+  color:#474e54;
+}
+
+.timeline{
+    position:relative;
+    max-width:min(100%, 1000px);
+    margin:80px auto;
+    margin-bottom: 150px;
+}
+
+/* center line */
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:0;
+    transform:translateX(-50%);
+    width:2px;
+    height:100%;
+    background:#475958;
+}
+
+.timeline-item{
+    position:relative;
+    width:50%;
+    margin-bottom:80px;
+}
+
+/* timeline dots */
+.timeline-item::before{
+    content:"";
+    position:absolute;
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    background:#016b29;
+    top:0px;
+    z-index:2;
+}
+
+/* left cards */
+.timeline-item.left{
+    padding-right:60px;
+    text-align:right;
+}
+
+.timeline-item.left::before{
+    right:-6px;
+}
+
+/* right cards */
+.timeline-item.right{
+    margin-left:50%;
+    padding-left:60px;
+}
+
+.timeline-item.right::before{
+    left:-6px;
+}
+
+/* cards */
+.timeline-card{
+    background:#f2fbff;
+    border:1px solid #111;
+    padding:25px;
+    min-width:0;
+}
+
+.timeline-card h3{
+    font-size:28px;
+    margin-bottom:10px;
+    line-height:1.2;
+    color:#016b29;
+    font-family: "EB Garamond", serif;
+}
+
+.timeline-card span{
+    display:block;
+    font-size:15px;
+    margin-bottom:15px;
+    color:#343030;
+    letter-spacing:1px;
+}
+
+.timeline-card p{
+    color:#475958;
+    line-height:1.6;
+    font-family: "EB Garamond", serif;
+    font-style: italic;
+}
+
+/* mobile */
+@media(max-width:768px){
+
+    .timeline::before{
+        left:20px;
+    }
+
+    .timeline-item{
+        width:100%;
+        margin-left:0 !important;
+        padding-left:60px !important;
+        padding-right:0 !important;
+        text-align:left !important;
+    }
+
+    .timeline-item::before{
+        left:14px !important;
+        right:auto !important;
+    }
+
+    .card h3{
+        font-size:22px;
+    }
+
+}

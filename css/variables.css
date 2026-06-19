@@ -1,0 +1,13 @@
+:root{
+  --site-bg:#f2fbff;
+  --paper-bg:#f2fbff;
+  --ink-main:#111;
+  --ink-soft:#474e54;
+  --terminal-green:#046035;
+  --accent:#111;
+  --border:#111;
+  --muted:#475958;
+  --page-pad:clamp(18px, 3vw, 30px);
+  --content-max:1200px;
+  --page-bottom-space:120px;
+}

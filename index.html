@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Daily Stack</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@400;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600;700&family=Oswald:wght@500;600;700&family=Special+Elite&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css?v=20260618-3" />
+  <link rel="stylesheet" href="css/global.css?v=20260618-3" />
+  <link rel="stylesheet" href="css/index.css?v=20260618-3" />
+</head>
+<body>
+
+<header class="top-bar">
+  <div class="zigzag"></div>
+  <div class="before-logo">
+    The Daily Stack By <br><div class="logo"> mhshanto007!</div>
+  </div>
+
+  <div class="time-wrapper">
+    <div class="status">
+      <span class="status-dot"></span>
+      <span>IS ALIVE</span>
+    </div>
+    <div class="time" id="time">loading...</div>
+  </div>
+</header>
+
+<main class="front-page">
+
+    <section class="front-hero" aria-labelledby="front-hero-title">
+      <div class="front-hero__story">
+        <p class="command front-command">
+          $ <span id="whoami"></span><span class="cursor">_</span>
+        </p>
+        <h1 id="front-hero-title">&gt; IT's MD. MAHEDI HASSAN</h1>
+        <h2>Software Developer_</h2>
+        <p class="front-deck">
+          Think. Break. Fix. Repeat.<br> Somehow, learn how computers think the way.<br> Every bug is a case file. Every solution raises a new question.
+        </p>
+      </div>
+
+      <figure class="front-hero__photo">
+        <img src="assets/optimized/profile-720.jpg" alt="MD. Mahedi Hassan profile photo" width="720" height="720" decoding="async" fetchpriority="high">
+        <figcaption>Filed from: Gosairhat, Shariatpur</figcaption>
+      </figure>
+    </section>
+
+    <div class="front-layout">
+      <div class="front-main-column">
+
+        <section class="front-section featured-story" aria-labelledby="featured-story-title">
+          <p class="front-section-label">FEATURED STORY</p>
+          <h2 id="featured-story-title">A Developer Exploring How Computer Think.</h2>
+          <p class="story-text">
+            From CSE foundations to APIs, machine learning research, and club leadership,
+            this portfolio follows a builder who likes practical tools, clear systems,
+            and projects that keep getting sharper with every iteration.
+          </p>
+          <div class="parent-front-link"><a class="front-link" href="about.html">Read Full Story &rarr;</a></div>
+        </section>
+
+        <section class="front-section front-projects" aria-labelledby="front-projects-title">
+          <div class="front-section-heading">
+            <p class="front-section-label" id="front-projects-title">FEATURED PROJECTS</p>
+          </div>
+
+          <div class="front-project-grid">
+            <article class="front-project-card">
+              <p class="front-card-label">Academic Project</p>
+              <h3>Hybrid Diabetic Retinopathy Classification</h3>
+              <p class="card-text">Transformer-based ensemble research for automated diabetic retinopathy grading.</p>
+              <div class="front-tags">
+                <span>Python</span>
+                <span>PyTorch</span>
+                <span>ML</span>
+              </div>
+              <a class="front-button" href="projects.html#pj-section-0">View Project</a>
+            </article>
+
+            <article class="front-project-card">
+              <p class="front-card-label">API Project</p>
+              <h3>Contact Management REST API</h3>
+              <p class="card-text">Full-stack contact manager with authentication, CRUD, search, and pagination.</p>
+              <div class="front-tags">
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>MongoDB</span>
+              </div>
+              <a class="front-button" href="projects.html#pj-section-1">View Project</a>
+            </article>
+
+            <article class="front-project-card">
+              <p class="front-card-label">Microservice</p>
+              <h3>URL Shortener Microservice</h3>
+              <p class="card-text">A compact Node.js service that validates URLs and redirects short codes.</p>
+              <div class="front-tags">
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>REST</span>
+              </div>
+              <a class="front-button" href="projects.html#pj-section-1">View Project</a>
+            </article>
+          </div>
+          <div class="parent-front-link"><a class="front-link" href="projects.html">Visit Project Archive &rarr;</a></div>
+        </section>
+      </div>
+
+      <aside class="front-sidebar" aria-label="Homepage newspaper sidebar">
+        <section class="sidebar-block">
+          <p class="front-section-label-slide">TECHNICAL BRIEF</p>
+          <ul class="brief-list">
+            <li>Python</li>
+            <li>HTML/CSS</li>
+            <li>SQL/MySQL</li>
+            <li>Git</li>
+            <li>PyTorch</li>
+          </ul>
+          <a class="front-link" href="skills.html">Open Skills Desk &rarr;</a>
+        </section>
+
+        <section class="sidebar-block">
+          <p class="front-section-label-slide">LATEST RECORDS</p>
+          <ul class="records-list">
+            <li>B.Sc. CSE Completed</li>
+            <li>Binary Club President</li>
+            <li>Deep Learning Research</li>
+            <li>Responsive Web Design Certification</li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+    <section class="front-section certificate-strip" aria-labelledby="certificate-strip-title">
+      <div class="front-section-heading">
+        <p class="front-section-label" id="certificate-strip-title">CERTIFICATE STRIP</p>
+      </div>
+
+      <div class="certificate-marquee" aria-label="Certificate previews">
+        <div class="certificate-track">
+          <article class="certificate-preview">
+            <img src="assets/optimized/cert-ieee.jpg" alt="IEEE Conference Presentation" loading="lazy" decoding="async">
+            <span>IEEE Conference Presentation</span>
+          </article>
+          <article class="certificate-preview">
+            <img src="assets/optimized/cert-aws-ai.jpg" alt="AWS AI Practitioner" loading="lazy" decoding="async">
+            <span>AWS AI Practitioner</span>
+          </article>
+          <article class="certificate-preview">
+            <img src="assets/optimized/cert-responsive-web-design.jpg" alt="Responsive Web Design" loading="lazy" decoding="async">
+            <span>Responsive Web Design</span>
+          </article>
+          <article class="certificate-preview">
+            <img src="assets/optimized/cert-president.jpg" alt="Binary Club President" loading="lazy" decoding="async">
+            <span>Binary Club President</span>
+          </article>
+          <article class="certificate-preview">
+            <img src="assets/optimized/cert-robo-camp.jpg" alt="Robotics Workshop" loading="lazy" decoding="async">
+            <span>Robotics Workshop</span>
+          </article>
+        </div>
+      </div>
+      <div class="parent-front-link"><a class="front-link" href="certificates.html">View All Certificates &rarr;</a></div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-left">
+      <div class="footer-before-logo">The Daily Stack By <br><div class="footer-logo">mhshanto007!</div></div>
+      <h2 id="footer-press-desk-title">For collaboration, questions, or a good build idea.</h2>
+    </div>
+    <div class="footer-right">
+      <div class="footer-press-details">
+        <p class="footer-front-section-label">CONTACT</p>
+        <a href="mailto:md.mahedi.hs007@gmail.com">md.mahedi.hs007@gmail.com</a>
+        <a href="https://github.com/mhshanto007" target="_blank" rel="noopener">GitHub / mhshanto007</a>
+        <a href="https://linkedin.com/in/mhshanto007" target="_blank" rel="noopener">LinkedIn / mhshanto007</a>
+        <span>Gosairhat, Shariatpur, Bangladesh</span>
+      </div>
+      <a class="footer-press-cta" href="contact.html">GET IN TOUCH</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 MD. MAHEDI HASSAN. All rights reserved.</p>
+  </div>
+</footer>
+
+<nav class="bottom-nav" aria-label="Primary navigation">
+  <button class="nav-trigger" type="button" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-links">
+    <a href="index.html">home</a>
+    <a href="about.html">about</a>
+    <a href="projects.html">projects</a>
+    <a href="skills.html">skills</a>
+    <a href="certificates.html">certificates</a>
+    <a href="contact.html">contact</a>
+  </div>
+</nav>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>

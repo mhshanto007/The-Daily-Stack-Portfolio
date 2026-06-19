@@ -1,0 +1,143 @@
+/* -------------5.SKILLS PAGE------------- */
+
+.skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr));
+      gap: 1.5rem;
+      padding: 2rem 1.5rem 3rem;
+      max-width: var(--content-max);
+      margin: 0 auto;
+    }
+
+/* TERMINAL CARD */
+.terminal-card {
+      min-width:0;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 0.78rem;
+    }
+
+.terminal-bar {
+      background: #f2f2f2;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+.dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+    }
+
+.dot-red   { background: #ff5f57; }
+.dot-yellow{ background: #febc2e; }
+.dot-green { background: #28c840; }
+
+.terminal-body {
+      padding: 14px 16px 20px;
+      min-height: 220px;
+      display:flex;
+      flex-direction:column;
+      min-width:0;
+    }
+
+.terminal-path {
+      color: #ffffffcc;
+      font-size: 0.72rem;
+      margin-bottom: 10px;
+      overflow-wrap:anywhere;
+    }
+
+.terminal-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 10px;
+      table-layout: fixed;
+    }
+
+.terminal-table th {
+      text-align: left;
+      color: #ffffffaa;
+      font-weight: 700;
+      padding-bottom: 4px;
+      font-size: 0.7rem;
+      letter-spacing: 0.05em;
+      width: 50%;
+    }
+
+
+.terminal-table td {
+      padding: 1px 0;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+.divider {
+      border: none;
+      border-top: 1px dashed rgba(255,255,255,0.2);
+      margin: 4px 0 6px;
+    }
+
+.skill-name {
+      color: #ffffffdd;
+      padding-right: 1.5rem;
+      overflow-wrap:anywhere;
+    }
+
+.level-advanced-r { color: #ff0000; font-weight: 700; }
+.level-intermediate-y { color: #fbff00; }
+.level-basic-g { color: #032516; }
+
+.terminal-prompt {
+      margin-top:auto;
+      color: #ffffffcc;
+      font-size: 0.72rem;
+    }
+
+.cursor {
+      display: inline-block;
+      width: 8px;
+      height: 1em;
+      background: currentColor;
+      vertical-align: text-bottom;
+      animation: blink 1s step-end infinite;
+    }
+
+@keyframes blink {
+      0%, 100% { opacity: 1; }
+      50%       { opacity: 0; }
+    }
+
+/* PER-CARD COLORS */
+.card-frontend  { background: #1a2340; }
+.card-backend   { background: #7da8a8; }
+.card-language  { background: #6b7c47; }
+.card-database  { background: #5ab4d8; }
+.card-tools     { background: #e07b1a; }
+.card-concepts  { background: #b5a282; }
+
+/* Adjust text contrast for lighter cards */
+.card-backend  .terminal-path,
+.card-backend  .terminal-prompt,
+.card-backend  .skill-name,
+.card-backend  .terminal-table th,
+.card-database .terminal-path,
+.card-database .terminal-prompt,
+.card-database .skill-name,
+.card-database .terminal-table th,
+.card-concepts .terminal-path,
+.card-concepts .terminal-prompt,
+.card-concepts .skill-name,
+.card-concepts .terminal-table th {
+  color: rgba(0,0,0,0.7);
+}
+
+.card-backend .divider,
+.card-database .divider,
+.card-concepts .divider {
+  border-top-color: rgba(0,0,0,0.2);
+}

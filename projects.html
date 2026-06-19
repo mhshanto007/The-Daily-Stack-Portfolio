@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | mhshanto007!</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@400;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600;700&family=Oswald:wght@500;600;700&family=Special+Elite&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css?v=20260618-3">
+  <link rel="stylesheet" href="css/global.css?v=20260618-3">
+  <link rel="stylesheet" href="css/projects.css?v=20260618-3">
+
+</head>
+<body>
+
+<!-- TOP BAR -->
+<header class="top-bar">
+  <div class="zigzag"></div>
+    <div class="logo">
+      mhshanto007!
+    </div>
+
+    <div class="time-wrapper">
+    <div class="status">
+      <span class="status-dot"></span>
+      <span>IS ALIVE</span>
+    </div>
+    <div class="time" id="time">
+    loading...
+    </div>
+    
+  </div>
+</header>
+
+<div class="page-wrap">
+
+  <section class="page-header-block">
+    <p class="page-header-label">
+      PROJECTS & INSIGHTS
+    </p>
+
+    <h1 class="page-header-title">
+      FEATURED PROJECTS
+    </h1>
+  </section>
+  
+    <div class="pj-scroll-hint">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M10 4v12M6 12l4 4 4-4"/>
+      </svg>
+      SCROLL
+    </div>
+  </div>
+
+<!-- PROJECT PAGE -->
+<main>
+    <div class="pj-section pj-theme-grey" id="pj-section-0">
+    <div class="pj-stage">
+
+      <!-- SECTION: Academic Project -->
+      <div class="pj-banner">
+        <span class="pj-banner__label">PROJECT TYPE : Academic Project</span>
+        <span class="pj-banner__count" id="pj-count-0">■ PROJECT 01</span>
+      </div>
+
+      <div class="pj-cards" id="pj-cards-0">
+
+        <!-- ─── CARD 1 ─── -->
+        <div class="pj-card pj-card--active" id="pj-section-0--card-0">
+          <div class="pj-card__left">
+
+            <h2 class="pj-card__title">Hybrid Diabetic Retinopathy Classification</h2>
+            <p class="pj-card__desc">Hybrid Deep Learning & Transformer-based Ensemble for Diabetic Retinopathy Classification.</p>
+            <button class="pj-card__cta" type="button" onclick="openProjectModal(0)">VIEW PROJECT ↗</button>
+            <div class="pj-card__tags">
+              <span class="pj-tag">ML</span>
+              <span class="pj-tag">Python</span>
+              <span class="pj-tag">PyTorch</span>
+            </div>
+          </div>
+          <div class="pj-card__right">
+            <div class="pj-card__img" style="background-image: url('assets/Project/DR.webp');"></div>
+          </div>
+        </div>
+        <!-- ─── CARD 1 END ─── -->
+
+      </div>
+
+      <div class="pj-dots" id="pj-dots-0">
+        <span class="pj-dot pj-dot--active"></span>
+        <!-- card add -->
+      </div>
+    </div>
+
+    <!-- scroll-spacer = (total card - 1) × 100vh. 1 card = 0vh -->
+    <div class="pj-spacer" style="height: 0vh;"></div>
+  </div>
+
+  <!-- gap -->
+  <div class="pj-gap"></div>
+
+  <!-- SECTION: API Projects -->
+  <div class="pj-section pj-theme-blue" id="pj-section-1">
+    <div class="pj-stage">
+
+      <div class="pj-banner">
+        <span class="pj-banner__label">PROJECT TYPE : API</span>
+        <span class="pj-banner__count" id="pj-count-1">■ PROJECT 01</span>
+      </div>
+
+      <div class="pj-cards" id="pj-cards-1">
+
+      <!-- ─── CARD 1 ─── -->
+        <div class="pj-card pj-card--active" id="pj-section-1--card-0">
+          <div class="pj-card__left">
+
+            <h2 class="pj-card__title">Contact Management REST API</h2>
+            <p class="pj-card__desc">Full-stack Contact Management app with Node.js, Express, MongoDB, and Vanilla JavaScript.</p>
+            <button class="pj-card__cta" type="button" onclick="openProjectModal(1)">VIEW PROJECT ↗</button>
+            <div class="pj-card__tags">
+              <span class="pj-tag">Node.js</span>
+              <span class="pj-tag">Express.js</span>
+              <span class="pj-tag">MongoDB</span>
+            </div>
+          </div>
+          <div class="pj-card__right">
+            <div class="pj-card__img" style="background-image: url('assets/Project/CMRA.png');"></div>
+          </div>
+        </div>
+        <!-- CARD 1 END -->
+
+        <!-- CARD 2 -->
+        <div class="pj-card pj-card--hidden" id="pj-section-1--card-1">
+          <div class="pj-card__left">
+
+            <h2 class="pj-card__title">Exercise Tracker</h2>
+            <p class="pj-card__desc">Full-stack Exercise Tracker with Node.js, Express, MongoDB. Users create accounts, add exercises, retrieve logs with filters.</p>
+            <button class="pj-card__cta" type="button" onclick="openProjectModal(2)">VIEW PROJECT ↗</button>
+            <div class="pj-card__tags">
+              <span class="pj-tag">Node.js</span>
+              <span class="pj-tag">MongoDB</span>
+            </div>
+          </div>
+          <div class="pj-card__right">
+            <div class="pj-card__img" style="background-image: url('assets/Project/ET.png');"></div>
+          </div>
+        </div>
+        <!-- CARD 2 END -->
+
+        <!-- CARD 3 -->
+        <div class="pj-card pj-card--hidden" id="pj-section-1--card-2">
+          <div class="pj-card__left">
+
+            <h2 class="pj-card__title">URL Shortener Microservice</h2>
+            <p class="pj-card__desc">Simple URL Shortener Microservice built with Node.js and Express.</p>
+            <button class="pj-card__cta" type="button" onclick="openProjectModal(3)">VIEW PROJECT ↗</button>
+            <div class="pj-card__tags">
+              <span class="pj-tag">Node.js</span>
+              <span class="pj-tag">Express.js</span>
+            </div>
+          </div>
+          <div class="pj-card__right">
+            <div class="pj-card__img" style="background-image: url('assets/Project/USM.png');"></div>
+          </div>
+        </div>
+        <!-- CARD 3 END -->
+
+      </div>
+      <!-- /pj-cards -->
+
+      <div class="pj-dots" id="pj-dots-1">
+        <span class="pj-dot pj-dot--active"></span>
+        <span class="pj-dot"></span>
+        <span class="pj-dot"></span>
+      </div>
+
+    </div>
+    <!-- /pj-stage -->
+    <!-- 3 card = (3-1)×100vh = 200vh -->
+    <div class="pj-spacer" style="height: 200vh;"></div>
+  </div>
+
+
+  <!-- gap -->
+  <div class="pj-gap"></div>
+
+
+  <!-- SECTION: SAAS -->
+  <div class="pj-section pj-theme-dark" id="pj-section-2">
+    <div class="pj-stage">
+
+      <div class="pj-banner pj-banner--dark">
+        <span class="pj-banner__label">PROJECT TYPE : Back-End Development and APIs V8</span>
+        <span class="pj-banner__count" id="pj-count-2">■ PROJECT 01</span>
+      </div>
+
+      <div class="pj-cards" id="pj-cards-2">
+
+        <!-- CARD 1 -->
+        <div class="pj-card pj-card--active" id="pj-section-2--card-0">
+          <div class="pj-card__left">
+
+            <h2 class="pj-card__title">StyleBook</h2>
+            <p class="pj-card__desc">From 'I hate this system' to 'Can we show other salons?'</p>
+            <button class="pj-card__cta" type="button" onclick="openProjectModal(4)">VIEW PROJECT ↗</button>
+            <div class="pj-card__tags">
+              <span class="pj-tag">SAAS</span>
+              <span class="pj-tag">TRANSFORMATION</span>
+            </div>
+          </div>
+          <div class="pj-card__right">
+            <div class="pj-card__img img--stylebook">
+            </div>
+          </div>
+        </div>
+        <!-- CARD 1 END -->
+
+        <!-- CARD 2 -->
+        <div class="pj-card pj-card--hidden" id="pj-section-2--card-1">
+          <div class="pj-card__left">
+
+            <h2 class="pj-card__title">DeskFlow</h2>
+            <p class="pj-card__desc">Turning scattered team rituals into one calm, shared rhythm.</p>
+            <button class="pj-card__cta" type="button" onclick="openProjectModal(5)">VIEW PROJECT ↗</button>
+            <div class="pj-card__tags">
+              <span class="pj-tag">PRODUCTIVITY</span>
+              <span class="pj-tag">B2B</span>
+            </div>
+          </div>
+          <div class="pj-card__right">
+            <div class="pj-card__img img--deskflow">
+              <span class="pj-card__img-label"></span>
+            </div>
+          </div>
+        </div>
+        <!-- CARD 2 END -->
+
+      </div>
+      <!-- /pj-cards -->
+
+      <div class="pj-dots" id="pj-dots-2">
+        <span class="pj-dot pj-dot--active"></span>
+        <span class="pj-dot"></span>
+      </div>
+
+    </div>
+    <!-- /pj-stage -->
+    <!-- 2 card = (2-1)×100vh = 100vh -->
+    <div class="pj-spacer" style="height: 100vh;"></div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    
+    <div class="footer-left">
+      <div class="footer-before-logo">
+        The Daily Stack By <br>
+        <div class="footer-logo">mhshanto007!</div>
+      </div>
+      <h2 id="footer-press-desk-title">For collaboration, questions, or a good build idea.</h2>
+    </div>
+
+    <div class="footer-right">
+      <div class="footer-press-details">
+        <p class="footer-front-section-label">CONTACT</p>
+        <a href="mailto:md.mahedi.hs007@gmail.com">md.mahedi.hs007@gmail.com</a>
+        <a href="https://github.com/mhshanto007" target="_blank" rel="noopener">GitHub / mhshanto007</a>
+        <a href="https://linkedin.com/in/mhshanto007" target="_blank" rel="noopener">LinkedIn / mhshanto007</a>
+        <span>Gosairhat, Shariatpur, Bangladesh</span>
+      </div>
+      <a class="footer-press-cta" href="contact.html">GET IN TOUCH</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 MD. MAHEDI HASSAN. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- BOTTOM NAV -->
+ <nav class="bottom-nav" aria-label="Primary navigation">
+
+  <button class="nav-trigger" type="button" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <div class="nav-links">
+    <a href="index.html">home</a>
+    <a href="about.html">about</a>
+    <a href="projects.html">projects</a>
+    <a href="skills.html">skills</a>
+    <a href="certificates.html">certificates</a>
+    <a href="contact.html">contact</a>
+  </div>
+
+</nav>
+
+<div class="pj-modal-overlay" id="pj-modal-overlay" role="presentation" onclick="closeProjectModal(event)">
+    <div class="pj-modal" role="dialog" aria-modal="true" aria-labelledby="pj-modal-title">
+
+      <div class="pj-modal__header">
+        <div class="pj-modal__tags" id="pj-modal-tags"></div>
+        <div class="pj-modal__date" id="pj-modal-date"></div>
+        <h2 class="pj-modal__title" id="pj-modal-title"></h2>
+        <p class="pj-modal__subtitle" id="pj-modal-subtitle"></p>
+        <button class="pj-modal__close" type="button" aria-label="Close project details" onclick="closeProjectModalBtn()">×</button>
+      </div>
+
+      <div class="pj-modal__body">
+        <div class="pj-modal__cover" id="pj-modal-cover"></div>
+
+        <p class="pj-modal__section-label">OVERVIEW</p>
+        <p class="pj-modal__text" id="pj-modal-overview"></p>
+
+        <p class="pj-modal__section-label">KEY HIGHLIGHTS</p>
+        <div class="pj-modal__stats" id="pj-modal-stats"></div>
+
+        <p class="pj-modal__section-label">TECH & ROLE</p>
+        <p class="pj-modal__text" id="pj-modal-role"></p>
+      </div>
+
+      <div class="pj-modal__footer">
+        <button class="pj-modal__btn pj-modal__btn--outline" type="button" onclick="closeProjectModalBtn()">← BACK</button>
+        <a class="pj-modal__btn" id="pj-modal-link" href="#" target="_blank" rel="noopener">VIEW ON GITHUB ↗</a>
+      </div>
+
+    </div>
+</div>
+
+
+  <script src="js/app.js" defer></script>
+  <script src="js/projects.js" defer></script>
+
+</body>
+</html>
